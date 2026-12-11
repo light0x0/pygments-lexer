@@ -1,0 +1,31 @@
+<div class="highlight"><pre><span></span><span class="c1">// A sample With program to test the Pygments lexer</span>
+<span class="cs">//! This is a documentation comment</span>
+<span class="k">fn</span> <span class="n">main</span><span class="p">():</span>
+    <span class="k">let</span> <span class="n">x</span><span class="p">:</span> <span class="nb">i32</span> <span class="o">=</span> <span class="mi">42</span>
+    <span class="k">var</span> <span class="n">name</span> <span class="o">=</span> <span class="s">"Alice"</span>
+    
+    <span class="c1">// Regular string</span>
+    <span class="k">let</span> <span class="n">greeting</span> <span class="o">=</span> <span class="s">"Hello, {name}!"</span>
+    
+    <span class="c1">// F-string with interpolation</span>
+    <span class="k">let</span> <span class="n">msg</span> <span class="o">=</span> <span class="si">f"</span><span class="s">User </span><span class="si">{</span><span class="n">name</span><span class="si">}</span><span class="s"> has </span><span class="si">{</span><span class="n">x</span><span class="si">}</span><span class="s"> points</span><span class="si">"</span>
+    
+    <span class="c1">// Numbers</span>
+    <span class="k">let</span> <span class="n">hex</span> <span class="o">=</span> <span class="mh">0xFF</span>
+    <span class="k">let</span> <span class="n">bin</span> <span class="o">=</span> <span class="mb">0b1010</span>
+    <span class="k">let</span> <span class="n">float</span> <span class="o">=</span> <span class="mf">3.14</span>
+    
+    <span class="c1">// Regex</span>
+    <span class="k">if</span> <span class="n">name</span> <span class="o">=~</span> <span class="sr">/alice/i</span><span class="p">:</span>
+        <span class="n">print</span><span class="p">(</span><span class="s">"Match!"</span><span class="p">)</span>
+    
+    <span class="c1">// Boolean constants</span>
+    <span class="k">let</span> <span class="n">flag</span> <span class="o">=</span> <span class="kc">true</span>
+    <span class="k">let</span> <span class="n">empty</span><span class="p">:</span> <span class="nb">Option</span><span class="p">[</span><span class="nb">i32</span><span class="p">]</span> <span class="o">=</span> <span class="nb">None</span>
+    
+    <span class="c1">// Type annotation</span>
+    <span class="k">let</span> <span class="n">result</span><span class="p">:</span> <span class="nb">Result</span><span class="p">[</span><span class="nb">i32</span><span class="p">,</span> <span class="nb">str</span><span class="p">]</span> <span class="o">=</span> <span class="nb">Ok</span><span class="p">(</span><span class="mi">10</span><span class="p">)</span>
+    
+    <span class="k">for</span> <span class="n">i</span> <span class="k">in</span> <span class="mi">0</span><span class="o">..</span><span class="mi">10</span><span class="p">:</span>
+        <span class="n">print</span><span class="p">(</span><span class="n">i</span><span class="p">)</span>
+</pre></div>
